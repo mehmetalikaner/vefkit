@@ -28,7 +28,7 @@ release notes can credit its author.
 - `vefkit lint` checks the hooks in `.claude/settings.json`: a misspelled event
   or type, a wrong or missing field (`settings/hook-schema`), and a script that
   does not exist (`settings/hook-command-not-found`).
-  By @mehmetalikaner in #PR.
+  By @mehmetalikaner in #242.
 - A mistyped long option gets a hint, as a mistyped command already does:
   `vefkit scan --exlude=x .` prints `Did you mean "--exclude"?` before the
   usage text. The exit code stays 2. By @viftode4 in #229.
