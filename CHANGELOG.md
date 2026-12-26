@@ -10,10 +10,11 @@ release notes can credit its author.
 ## [Unreleased]
 
 ### Added
-- Secret scan now detects Grafana service account tokens (`grafana-token`).
 
-- A `cloudflare-token` secret rule for Cloudflare API tokens (`cfk_`, `cfut_`,
-  `cfat_` prefixes, 40 or more characters after the prefix), closes #223.
+- Secret scan detects Grafana service account tokens (`grafana-token`).
+  By @miki8013 in #233.
+- Secret scan detects Cloudflare API tokens (`cloudflare-token`: `cfk_`,
+  `cfut_` and `cfat_`). By @viftode4 in #231.
 - A GitHub Action in this repository: `uses: VefkHQ/vefkit@<ref>` runs `scan`
   or `lint`, fails the step on a finding and shows it on its file and line in
   the pull request, redacted. It needs no token (#23).
@@ -24,7 +25,6 @@ release notes can credit its author.
   files on disk. The plain git hook in the README is now that one line; the old
   one missed a secret that was staged and then removed only from the file.
   By @mehmetalikaner in #235.
-
 - A mistyped long option gets a hint, as a mistyped command already does:
   `vefkit scan --exlude=x .` prints `Did you mean "--exclude"?` before the
   usage text. The exit code stays 2. By @viftode4 in #229.
